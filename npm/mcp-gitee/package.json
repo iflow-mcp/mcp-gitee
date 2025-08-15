@@ -1,5 +1,5 @@
 {
-  "name": "@gitee/mcp-gitee",
+  "name": "@iflow-mcp/mcp-gitee",
   "version": "0.1.13",
   "description": "Model Context Protocol (MCP) server for Gitee",
   "main": "./bin/index.js",
